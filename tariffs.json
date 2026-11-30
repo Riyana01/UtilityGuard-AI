@@ -1,0 +1,131 @@
+{
+  "disclaimer": "ALL RATES ARE SAMPLE ESTIMATES FOR DEMONSTRATION AND HACKATHON PURPOSES ONLY. REAL RATES MUST BE VERIFIED FROM OFFICIAL UTILITY BOARD GAZETTES.",
+  "plans": {
+    "tangedco_domestic_sample": {
+      "name": "Tamil Nadu Domestic (LT-1A Sample)",
+      "utility_type": "Electricity",
+      "billing_cycle": "Bi-Monthly (2 Months)",
+      "fixed_charge": 50.0,
+      "duty_percent": 5.0,
+      "unit_name": "kWh (Units)",
+      "currency": "INR (₹)",
+      "is_sample": true,
+      "slabs": [
+        {
+          "min_unit": 0,
+          "max_unit": 100,
+          "rate": 0.0,
+          "description": "0 - 100 units (State Govt 100-Unit Subsidy Scheme)"
+        },
+        {
+          "min_unit": 100,
+          "max_unit": 200,
+          "rate": 2.25,
+          "description": "101 - 200 units @ ₹2.25/unit"
+        },
+        {
+          "min_unit": 200,
+          "max_unit": 400,
+          "rate": 4.50,
+          "description": "201 - 400 units @ ₹4.50/unit"
+        },
+        {
+          "min_unit": 400,
+          "max_unit": 500,
+          "rate": 6.00,
+          "description": "401 - 500 units @ ₹6.00/unit"
+        },
+        {
+          "min_unit": 500,
+          "max_unit": 999999,
+          "rate": 8.00,
+          "description": "Above 500 units @ ₹8.00/unit"
+        }
+      ]
+    },
+    "general_domestic_sample": {
+      "name": "General Domestic Electricity (Standard 3-Slab)",
+      "utility_type": "Electricity",
+      "billing_cycle": "Monthly",
+      "fixed_charge": 75.0,
+      "duty_percent": 5.0,
+      "unit_name": "kWh (Units)",
+      "currency": "INR (₹)",
+      "is_sample": true,
+      "slabs": [
+        {
+          "min_unit": 0,
+          "max_unit": 100,
+          "rate": 3.00,
+          "description": "First 100 units @ ₹3.00/unit"
+        },
+        {
+          "min_unit": 100,
+          "max_unit": 300,
+          "rate": 5.50,
+          "description": "101 - 300 units @ ₹5.50/unit"
+        },
+        {
+          "min_unit": 300,
+          "max_unit": 999999,
+          "rate": 8.50,
+          "description": "Above 300 units @ ₹8.50/unit"
+        }
+      ]
+    },
+    "commercial_sample": {
+      "name": "Commercial LT (Small Shop/Office Sample)",
+      "utility_type": "Electricity",
+      "billing_cycle": "Monthly",
+      "fixed_charge": 180.0,
+      "duty_percent": 6.0,
+      "unit_name": "kWh (Units)",
+      "currency": "INR (₹)",
+      "is_sample": true,
+      "slabs": [
+        {
+          "min_unit": 0,
+          "max_unit": 100,
+          "rate": 7.50,
+          "description": "0 - 100 units @ ₹7.50/unit"
+        },
+        {
+          "min_unit": 100,
+          "max_unit": 999999,
+          "rate": 10.50,
+          "description": "Above 100 units @ ₹10.50/unit"
+        }
+      ]
+    },
+    "water_domestic_sample": {
+      "name": "Municipal Water Supply (Domestic Sample)",
+      "utility_type": "Water",
+      "billing_cycle": "Monthly",
+      "fixed_charge": 30.0,
+      "duty_percent": 0.0,
+      "unit_name": "kL (Kiloliters / 1000L)",
+      "currency": "INR (₹)",
+      "is_sample": true,
+      "slabs": [
+        {
+          "min_unit": 0,
+          "max_unit": 10,
+          "rate": 4.00,
+          "description": "0 - 10 kL @ ₹4.00/kL"
+        },
+        {
+          "min_unit": 10,
+          "max_unit": 25,
+          "rate": 10.00,
+          "description": "11 - 25 kL @ ₹10.00/kL"
+        },
+        {
+          "min_unit": 25,
+          "max_unit": 999999,
+          "rate": 20.00,
+          "description": "Above 25 kL @ ₹20.00/kL"
+        }
+      ]
+    }
+  }
+}

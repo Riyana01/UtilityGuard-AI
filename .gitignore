@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+scratch_test_output.pdf
+.venv/
+*.db
